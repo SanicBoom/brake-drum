@@ -1,0 +1,25 @@
+{
+  "name": "brake-drum",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "1_bowed_rr2": "BrakeDrum1_Bowed_rr2_Mid.wav",
+    "1_hammer_v1_rr1": "BrakeDrum1_Hammer_v1_rr1_Mid.wav",
+    "1_hammer_v2_rr1": "BrakeDrum1_Hammer_v2_rr1_Mid.wav",
+    "1_hammer_v3_rr1": "BrakeDrum1_Hammer_v3_rr1_Mid.wav",
+    "1_susp_v1_rr1": "BrakeDrum1_Susp_v1_rr1_Mid.wav",
+    "1_susp_v3_rr1": "BrakeDrum1_Susp_v3_rr1_Mid.wav",
+    "1_yarnm_v1_rr1": "BrakeDrum1_YarnM_v1_rr1_Mid.wav",
+    "1_yarnm_v2_rr1": "BrakeDrum1_YarnM_v2_rr1_Mid.wav",
+    "1_yarnm_v3_rr1": "BrakeDrum1_YarnM_v3_rr1_Mid.wav",
+    "2_bowed_rr1": "BrakeDrum2_Bowed_rr1_Mid.wav",
+    "2_hammer1_v1_rr1": "BrakeDrum2_Hammer1_v1_rr1_Mid.wav",
+    "2_hammer1_v2_rr1": "BrakeDrum2_Hammer1_v2_rr1_Mid.wav",
+    "2_hammer3_v1_rr1": "BrakeDrum2_Hammer3_v1_rr1_Mid.wav",
+    "2_hammer3_v2_rr1": "BrakeDrum2_Hammer3_v2_rr1_Mid.wav",
+    "2_hammer3_v3_rr1": "BrakeDrum2_Hammer3_v3_rr1_Mid.wav",
+    "2_susp_v1_rr1": "BrakeDrum2_Susp_v1_rr1_Mid.wav",
+    "2_susp_v2_rr1": "BrakeDrum2_Susp_v2_rr1_Mid.wav"
+  }
+}
